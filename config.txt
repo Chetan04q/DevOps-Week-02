@@ -1,1 +1,1 @@
-title=My App - About
+title=My App - Login and About
